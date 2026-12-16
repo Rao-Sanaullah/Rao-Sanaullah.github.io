@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Publications | Sanaullah</title>
+<meta name="description" content="Publications of Sanaullah, synced from Google Scholar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="index.html">Dr.-Ing. Sanaullah</a>
+    <button class="burger" aria-label="Menu">☰</button>
+    <div class="menu"><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html" class="active">Publications</a><a href="experience.html">Experience</a><a href="cv.html">CV</a></div>
+  </div>
+</nav>
+
+<main class="wrap">
+  <div class="page-head"><h1>Publications</h1><p>The list updates automatically from <a href="https://scholar.google.com/citations?user=g1ERx2cAAAAJ">Google Scholar</a> every week. Papers under review are listed first.</p></div>
+  <div class="metrics">
+    <div class="metric"><b id="m-count">—</b><span>Publications</span></div>
+    <div class="metric"><b id="m-cites">—</b><span>Citations</span></div>
+    <div class="metric"><b id="m-h">—</b><span>h-index</span></div>
+    <div class="metric"><b id="m-i10">—</b><span>i10-index</span></div>
+  </div>
+  <p class="sync-note" id="sync-note"></p>
+
+  <section id="review-section">
+    <h2>Under review</h2>
+    <div class="review-box" id="review-list"></div>
+  </section>
+
+  <section style="padding-top:10px">
+    <h2>Published</h2>
+    <div class="toolbar">
+      <input id="q" type="search" placeholder="Search title, author or venue">
+      <select id="year"><option value="">All years</option></select>
+      <select id="sort"><option value="year">Newest first</option><option value="cites">Most cited</option></select>
+    </div>
+    <div id="pub-list"><p style="color:var(--muted)">Loading…</p></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Sanaullah · <a href="mailto:mr.raosanaullah@gmail.com">mr.raosanaullah@gmail.com</a> · <a href="https://scholar.google.com/citations?user=g1ERx2cAAAAJ">Google Scholar</a> · <a href="https://github.com/Rao-Sanaullah">GitHub</a></div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
