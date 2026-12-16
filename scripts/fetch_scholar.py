@@ -1,8 +1,4 @@
-"""Sync publications from Google Scholar (via SerpAPI) into data/publications.json.
-
-Runs from the GitHub Action in .github/workflows/scholar-sync.yml.
-Needs the repository secret SERPAPI_KEY. Keeps the old file if anything fails.
-"""
+"""Sync publications from Google Scholar (via SerpAPI) into data/publications.json."""
 import json, os, sys, datetime, urllib.parse, urllib.request
 
 AUTHOR_ID = "g1ERx2cAAAAJ"
