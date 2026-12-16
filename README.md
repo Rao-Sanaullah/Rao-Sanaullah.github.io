@@ -16,6 +16,3 @@ Personal website of Sanaullah: https://rao-sanaullah.github.io
   profile `g1ERx2cAAAAJ` through SerpAPI and rewrites `data/publications.json`. Needs the repository secret `SERPAPI_KEY`.
   Run it by hand from **Actions → Sync Google Scholar publications → Run workflow**.
 
-## Images
-- `image.png` in the repo root: front-page research image (replaces the three panels).
-- `photo.jpg` (square): profile photo.
