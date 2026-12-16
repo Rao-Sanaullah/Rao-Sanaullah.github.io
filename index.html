@@ -22,7 +22,7 @@
 <main class="wrap">
   <header class="hero">
     <!-- Put your photo in the repo as photo.jpg; the initial shows until then. -->
-    <div class="photo"><img src="photo.jpg" alt="Sanaullah" onerror="this.remove()">S</div>
+    <div class="photo"><img src="photo.jpg" alt="Dr.-Ing. Sanaullah" onerror="this.parentNode.textContent='S'"></div>
     <div>
       <h1>Dr.-Ing. Sanaullah</h1>
       <p class="role"><strong>Senior AI Researcher</strong> · Advanced Robotics Research Center, Korea Institute of Machinery and Materials (KIMM), Daejeon · Korea Brain Pool Fellow</p>
@@ -57,30 +57,39 @@
       <img class="abstract-img" src="image.png" alt="Research overview" onload="var f=document.querySelector('.abstract-flow');if(f)f.remove()" onerror="this.remove()">
       <div class="abstract-flow">
         <div class="stage">
-          <div class="label">01 · Perceive</div>
-          <div class="img"><video class="lazyvid" data-src="assets/video/event-action.webm" poster="assets/img/event-action-poster.jpg" muted loop playsinline controls preload="none"></video></div>
-          <h4>Neuromorphic and multimodal sensing</h4>
-          <p>Event cameras and spiking neural networks for low-latency, low-power robot perception, here recognising manipulation actions live.</p><a class="stage-link" href="research.html">Event-based action recognition →</a>
-        </div>
-        <div class="arrow">→</div>
-        <div class="stage">
-          <div class="label">02 · Understand</div>
+          <div class="label">01 · Understand</div>
           <div class="img contain"><video class="lazyvid" data-src="assets/video/so101-2.mp4" poster="assets/img/so101-2-poster.jpg" muted loop playsinline controls preload="none"></video></div>
           <h4>Reasoning with VLMs and LLMs</h4>
           <p>VLM supervision that decides when a robot should act: on the SO-ARM101, a VLM gates a frozen ACT policy so the arm picks only the requested object.</p><a class="stage-link" href="research.html">VLM-supervised grasping →</a>
         </div>
         <div class="arrow">→</div>
         <div class="stage">
-          <div class="label">03 · Act</div>
+          <div class="label">02 · Act</div>
           <div class="img"><video class="lazyvid" data-src="assets/video/groot-sim.mp4" poster="assets/img/groot-sim-poster.jpg" muted loop playsinline controls preload="none"></video></div>
           <h4>Vision-language-action control</h4>
           <p>VLA and world action models for bimanual manipulation on the FFW-SG2, from Isaac Lab simulation to the real humanoid.</p><a class="stage-link" href="research.html">GR00T on the FFW-SG2 →</a>
+        </div>
+        <div class="arrow">→</div>
+        <div class="stage">
+          <div class="label">03 · Perceive efficiently</div>
+          <div class="img"><video class="lazyvid" data-src="assets/video/snn-cost.mp4" poster="assets/img/snn-cost-poster.jpg" muted loop playsinline controls preload="none"></video></div>
+          <h4>Neuromorphic object detection with SNNs</h4>
+          <p>Event-camera detection and classification with spiking neural networks on an edge device: compute cost stays minimal while nothing happens and rises only when an object is detected. Shown at 2× speed.</p><a class="stage-link" href="research.html">Spike vision on edge devices →</a>
         </div>
       </div>
       <div class="abstract-base">
         <span class="tag">Sim-to-real transfer</span><span class="tag">Edge AI on NVIDIA Jetson</span><span class="tag">Safe HRI</span><span class="tag">Real-robot deployment</span>
       </div>
     </div>
+  </section>
+
+  <section>
+    <h2>Research interests</h2>
+    <div class="interests"><div class="tags">
+      <span class="tag">Vision-language-action models</span><span class="tag">Bimanual manipulation</span><span class="tag">World action models</span>
+      <span class="tag">Sim-to-real transfer</span><span class="tag">VLM/LLM task planning and verification</span><span class="tag">Human-robot interaction and safety</span>
+      <span class="tag">Robot navigation</span><span class="tag">Event cameras</span><span class="tag">Spiking neural networks</span><span class="tag">Trustworthy and edge AI</span>
+    </div></div>
   </section>
 
   <section>
@@ -101,14 +110,7 @@
     </ul>
   </section>
 
-  <section>
-    <h2>Research interests</h2>
-    <div class="tags">
-      <span class="tag">Vision-language-action models</span><span class="tag">Bimanual manipulation</span><span class="tag">World action models</span>
-      <span class="tag">Sim-to-real transfer</span><span class="tag">VLM/LLM task planning and verification</span><span class="tag">Human-robot interaction and safety</span>
-      <span class="tag">Robot navigation</span><span class="tag">Event cameras</span><span class="tag">Spiking neural networks</span><span class="tag">Trustworthy and edge AI</span>
-    </div>
-  </section>
+
 </main>
 
 <footer>
