@@ -1,6 +1,315 @@
 {
- "updated": "",
- "source": "Google Scholar (filled by the first sync)",
- "metrics": {},
- "publications": []
+ "updated": "2026-12-16",
+ "source": "Google Scholar",
+ "metrics": {
+  "citations": 236,
+  "h_index": 7,
+  "i10_index": 6
+ },
+ "publications": [
+  {
+   "title": "MindGuard: Embedded agentic VLM for real-time multimodal threat detection in AI",
+   "authors": "S Sanaullah, H Byung-Kil, T Jungeblut, A Dmitrienko, DI Park",
+   "venue": "Neurocomputing 709, 2027",
+   "year": 2027,
+   "citations": 0,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:dfsIfKJdRG4C"
+  },
+  {
+   "title": "A Three-Layer Threat Assessment Pipeline for Human-Robot Interaction Safety",
+   "authors": "Sanaullah, H Byung-Kil, A Dmitrienko, H Honda, T Jungeblut, DI Park",
+   "venue": "KDD'26@Workshop on Ethical Artificial Intelligence: Methods and Applications …, 2026",
+   "year": 2026,
+   "citations": 0,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:cFHS6HbyZ2cC"
+  },
+  {
+   "title": "MindGuard: Embedded agentic VLM for real-time multimodal threat detection in physical AI",
+   "authors": "Sanaullah, H Byung-Kil, T Jungeblut, A Dmitrienko, DI Park",
+   "venue": "Neurocomputing, 134624, 2026",
+   "year": 2026,
+   "citations": 0,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:4OULZ7Gr8RgC"
+  },
+  {
+   "title": "A Robust Event-to-Spike Conversion Framework Preserving Temporal Dynamics for Spiking Neural Networks in Embodied Robotics",
+   "authors": "Sanaullah, T Jungeblut, A Dmitrienko, H Byung-Kil, D Il Park",
+   "venue": "International Conference on Engineering Applications of Neural Networks, 121-134, 2026",
+   "year": 2026,
+   "citations": 0,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:u_35RYKgDlwC"
+  },
+  {
+   "title": "An Interactive Agent Framework for VLA-Based Robotic Manipulation with Human-in-the-Loop Control",
+   "authors": "Sanaullah, A Kumar, JY Kim, S Jamshed, HBK Abasi, DI Park",
+   "venue": "The 41st Institute of Control, Robotics and Systems Conference (ICROS 2026), 2026",
+   "year": 2026,
+   "citations": 0,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:a0OBvERweLwC"
+  },
+  {
+   "title": "DNA: Detecting Early Signs of Neurodegenerative Diseases Through Activity and Sleep Analysis",
+   "authors": "H Attaullah, S Sanaullah, A Peters, QA Ahmed, J Baudisch, T Jungeblut",
+   "venue": "Frontiers in Neuroscience 19, 1617758, 2025",
+   "year": 2025,
+   "citations": 3,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:rO6llkc54NcC"
+  },
+  {
+   "title": "RAVSim v2. 0: Enhanced visualization and comparative analysis for neural network models (vol 29, 102006, 2025)",
+   "authors": "Sanaullah, A Schneider, J Wassmuth, U Rueckert, T Jungeblut",
+   "venue": "SOFTWAREX 30, 2025",
+   "year": 2025,
+   "citations": 0,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:fPk4N6BV_jEC"
+  },
+  {
+   "title": "RAVSim v2. 0: Enhanced visualization and comparative analysis for neural network models",
+   "authors": "Sanaullah, A Schneider, J Waßmuth, U Rückert, T Jungeblut",
+   "venue": "SoftwareX 29, 102006, 2025",
+   "year": 2025,
+   "citations": 2,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:M05iB0D1s5AC"
+  },
+  {
+   "title": "Corrigendum to “RAVSim v2. 0: Enhanced visualization and comparative analysis for neural network models”[SoftwareX volume 29, February 2025 Article Number: 102006]",
+   "authors": "Sanaullah, A Schneider, J Waßmuth, U Rückert, T Jungeblut",
+   "venue": "SoftwareX, 102052, 2025",
+   "year": 2025,
+   "citations": 0,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:pqnbT2bcN3wC"
+  },
+  {
+   "title": "Automating Neural Model Selection in Spiking Neural Networks Using AutoML Techniques",
+   "authors": "Sanaullah, H Honda, K Roy, A Schneider, J Waßmuth, T Jungeblut",
+   "venue": "2025 22nd International Learning and Technology Conference (L&T) 22, 274-279, 2025",
+   "year": 2025,
+   "citations": 3,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:HoB7MX3m0LUC"
+  },
+  {
+   "title": "Design-Space Exploration of Biologically-Inspired SNN Models for Application-Specific Many-Core Systems",
+   "authors": "S Sanaullah",
+   "venue": "",
+   "year": 2025,
+   "citations": 2,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:ZHo1McVdvXMC"
+  },
+  {
+   "title": "Spiking neural network models analysis on field programmable gate arrays",
+   "authors": "S Koravuna, S Sanaullah, T Jungeblut, U Rückert",
+   "venue": "International Conference on Intelligent and Innovative Computing …, 2024",
+   "year": 2024,
+   "citations": 3,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:ldfaerwXgEUC"
+  },
+  {
+   "title": "FL-DL: Fuzzy Logic with Deep Learning, Hybrid Anomaly Detection and Activity Prediction in Smart Homes Data-Sets",
+   "authors": "H Attaullah, S Sanaullah, T Jungeblut",
+   "venue": "2024 IEEE 24th International Symposium on Computational Intelligence and …, 2024",
+   "year": 2024,
+   "citations": 0,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:g5m5HwL7SMYC"
+  },
+  {
+   "title": "Encryption techniques for privacy-preserving cnn models: Performance and practicality in urban ai applications",
+   "authors": "Sanaullah, H Attaullah, T Jungeblut",
+   "venue": "Proceedings of the 2nd ACM SIGSPATIAL International Workshop on Advances in …, 2024",
+   "year": 2024,
+   "citations": 3,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:35N4QoGY0k4C"
+  },
+  {
+   "title": "Advancements in neural network generations",
+   "authors": "S Sanaullah, S Koravuna, U Rückert, T Jungeblut",
+   "venue": "DataNinja sAIOnARA Conference, 2024",
+   "year": 2024,
+   "citations": 3,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:vV6vV6tmYwMC"
+  },
+  {
+   "title": "Trade-offs between privacy and performance in encrypted dataset using machine learning models",
+   "authors": "Sanaullah, H Attaullah, T Jungeblut",
+   "venue": "DataNinja sAIOnARA Conference, 2024",
+   "year": 2024,
+   "citations": 2,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:lSLTfruPkqcC"
+  },
+  {
+   "title": "Analyzing Machine Learning Models for Activity Recognition Using Homomorphically Encrypted Real-World Smart Home Datasets: A Case Study",
+   "authors": "H Attaullah, S Sanaullah, T Jungeblut",
+   "venue": "Applied Sciences 14 (19), 9047, 2024",
+   "year": 2024,
+   "citations": 8,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:RYcK_YlVTxYC"
+  },
+  {
+   "title": "Poster: Selection of Optimal Neural Model using Spiking Neural Network for Edge Computing",
+   "authors": "Sanaullah, K Roy, U Ruckert, T Jungeblut",
+   "venue": "2024 IEEE 44th International Conference on Distributed Computing Systems …, 2024",
+   "year": 2024,
+   "citations": 6,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:J_g5lzvAfSwC"
+  },
+  {
+   "title": "A Spike Vision Approach for Multi-object Detection and Generating Dataset Using Multi-core Architecture on Edge Device",
+   "authors": "Sanaullah, K Shamini, R Ulrich, T Jungeblut",
+   "venue": "Engineering Applications of Neural Networks: 25th International Conference …, 2024",
+   "year": 2024,
+   "citations": 2,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:GnPB-g6toBAC"
+  },
+  {
+   "title": "The next-gen interactive runtime simulator for neural network programming",
+   "authors": "S Sanaullah, H Attaullah, T Jungeblut",
+   "venue": "Companion proceedings of the 8th international conference on the art …, 2024",
+   "year": 2024,
+   "citations": 4,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:RGFaLdJalmkC"
+  },
+  {
+   "title": "A Novel Spike Vision Approach for Robust Multi-Object Detection Using SNNs",
+   "authors": "Sanaullah, S Koravuna, U Rückert, T Jungeblut",
+   "venue": "Novel Trends in Data Science 2023, 2024",
+   "year": 2024,
+   "citations": 0,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:maZDTaKrznsC"
+  },
+  {
+   "title": "A Hybrid Spiking-Convolutional Neural Network Approach for Advancing Machine Learning Models",
+   "authors": "Sanaullah, K Roy, U Rückert, T Jungeblut",
+   "venue": "Northern Lights Deep Learning Conference, 220-227, 2024",
+   "year": 2024,
+   "citations": 16,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:JV2RwH3_ST0C"
+  },
+  {
+   "title": "Advancements in Neural Network Generations",
+   "authors": "S Ullah, S Koravuna, U Rückert, T Jungeblut",
+   "venue": "Proceedings of the sAIOnARA Conference, 2024",
+   "year": 2024,
+   "citations": 0,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:2P1L_qKh6hAC"
+  },
+  {
+   "title": "A Hybrid Spiking-Convolutional Neural Network Approach for Advancing High-Quality Image Inpainting",
+   "authors": "S Ullah, A Amanullah, K Roy, JA Lee, S Chul-Jun, T Jungeblut",
+   "venue": "In International Conference on Computer Vision - workshop: PerDream (ICCV …, 2023",
+   "year": 2023,
+   "citations": 6,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:isC4tDSrTZIC"
+  },
+  {
+   "title": "Transforming Event-Based into Spike-Rate Datasets for Enhancing Neuronal Behavior Simulation to Bridging the Gap for SNNs",
+   "authors": "S Ullah, S Koravuna, U Rückert, T Jungeblut",
+   "venue": "In International Conference on Computer Vision - workshop: PerDream (ICCV …, 2023",
+   "year": 2023,
+   "citations": 4,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:qUcmZB5y_30C"
+  },
+  {
+   "title": "Evaluation of Spiking Neural Nets-Based Image Classification Using the Runtime Simulator RAVSim.",
+   "authors": "Sanaullah, S Koravuna, U Rückert, T Jungeblut",
+   "venue": "International Journal of Neural Systems, 2350044-2350044, 2023",
+   "year": 2023,
+   "citations": 36,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:3fE2CSJIrl8C"
+  },
+  {
+   "title": "Analysis of MR Images for Early and Accurate Detection of Brain Tumor using Resource Efficient Simulator Brain Analysis",
+   "authors": "S Ullah, T Jungeblut",
+   "venue": "19th International Conference on Machine Learning and Data Mining MLDM, 2023",
+   "year": 2023,
+   "citations": 6,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:k_IJM867U9cC"
+  },
+  {
+   "title": "Digit Recognition Using Spiking Neural Networks on FPGA",
+   "authors": "S Koravuna, Sanaullah, T Jungeblut, U Rückert",
+   "venue": "International Work-Conference on Artificial Neural Networks, 406-417, 2023",
+   "year": 2023,
+   "citations": 0,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:IWHjjKOFINEC"
+  },
+  {
+   "title": "Streamlined Training of GCN for Node Classification with Automatic Loss Function and Optimizer Selection",
+   "authors": "Sanaullah, S Koravuna, U Rückert, T Jungeblut",
+   "venue": "International Conference on Engineering Applications of Neural Networks, 191-202, 2023",
+   "year": 2023,
+   "citations": 12,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:R3hNpaxXUhUC"
+  },
+  {
+   "title": "Design-Space Exploration of SNN Models using Application-Specific Multi-Core Architectures",
+   "authors": "S Ullah, S Koravuna, U Rückert, T Jungeblut",
+   "venue": "2023 Neuro-Inspired Computing Elements (NICE) Conference, 2023",
+   "year": 2023,
+   "citations": 4,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:j3f4tGmQtD8C"
+  },
+  {
+   "title": "Evaluating Spiking Neural Network Models: A Comparative Performance Analysis",
+   "authors": "Sanaullah, S Koravuna, U Rückert, T Jungeblut",
+   "venue": "Dataninja Spring School 2023, 2023",
+   "year": 2023,
+   "citations": 1,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:_Qo2XoVZTnwC"
+  },
+  {
+   "title": "Exploring spiking neural networks: a comprehensive analysis of mathematical models and applications",
+   "authors": "Sanaullah, S Koravuna, U Rückert, T Jungeblut",
+   "venue": "Frontiers in Computational Neuroscience 17, 2023",
+   "year": 2023,
+   "citations": 68,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:M3NEmzRMIkIC"
+  },
+  {
+   "title": "NireHApS: Neuro-Inspired and Resource-Efficient Hardware-Architectures for Plastic SNNs",
+   "authors": "S Ullah, S Koravuna, T Jungeblut, U Rückert",
+   "venue": "",
+   "year": 2022,
+   "citations": 0,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:hFOr9nPyWt4C"
+  },
+  {
+   "title": "SNNs model analyzing and visualizing experimentation using RAVSim",
+   "authors": "Sanaullah, S Koravuna, U Rückert, T Jungeblut",
+   "venue": "International conference on engineering applications of neural networks, 40-51, 2022",
+   "year": 2022,
+   "citations": 20,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:5nxA0vEk-isC"
+  },
+  {
+   "title": "Real-Time Resource Efficient Simulator for SNNs-based Model Experimentation",
+   "authors": "Sanaullah, S Koravuna, T Jungeblut, U Rückert",
+   "venue": "Dataninja Spring School 2022, 2022",
+   "year": 2022,
+   "citations": 3,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:mB3voiENLucC"
+  },
+  {
+   "title": "SNNs Model Analyzing and Visualizing Experimentation Using RAVSim",
+   "authors": "S Ullah, S Koravuna, U Rückert, T Jungeblut",
+   "venue": "Engineering Applications of Neural Networks. 23rd International Conference …, 2022",
+   "year": 2022,
+   "citations": 0,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:hMod-77fHWUC"
+  },
+  {
+   "title": "A parallel approach to perform threshold value and propagation delay analyses of genetic logic circuit models",
+   "authors": "Sanaullah, H Baig, J Madsen, JA Lee",
+   "venue": "ACS Synthetic Biology 9 (12), 3422-3428, 2020",
+   "year": 2020,
+   "citations": 17,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:ns9cj8rnVeAC"
+  },
+  {
+   "title": "Accelerating the Threshold and Timing Analysis of Genetic Logic Circuit Models",
+   "authors": "Sanaullah, H Baig, JA Lee",
+   "venue": "IWBDA 2019, 2019",
+   "year": 2019,
+   "citations": 2,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g1ERx2cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=g1ERx2cAAAAJ:_FxGoFyzp5QC"
+  }
+ ]
 }
