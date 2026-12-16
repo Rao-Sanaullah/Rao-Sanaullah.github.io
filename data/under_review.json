@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Closed-Loop Evaluation of Vision-Language-Action Models for Bimanual Manipulation from Simulation to Reality on a Bimanual Humanoid Robot",
+    "authors": "Sanaullah, et al.",
+    "venue": "Robotics and Autonomous Systems",
+    "status": "Under review",
+    "link": "https://rao-sanaullah.github.io/Groot_results/"
+  },
+  {
+    "title": "Event-Based Object and Manipulation-Action Recognition with Spiking Neural Networks for Low-Latency Robotic Perception",
+    "authors": "Sanaullah, Han Byung-Kil, Thorsten Jungeblut, Alexandra Dmitrienko, Dong-il Park",
+    "venue": "Scientific Reports",
+    "status": "Under review",
+    "link": "https://rao-sanaullah.github.io/Event-Based-Action-Recognition/"
+  }
+]
